@@ -15,10 +15,10 @@ For the fastest gaming experience with no lag, play directly at:
 ## 🕹️ Top Rated Unblocked Games
 | Game Title | Category | Play Link |
 | :--- | :--- | :--- |
-| **Retro Bowl** | Sports | [Play Now](https://www.unblockedgameszone.com/game/retro-bowl) |
-| **Slope** | Running / 3D | [Play Now](https://www.unblockedgameszone.com/game/slope) |
-| **1v1.LOL** | Action / Shooter | [Play Now](https://www.unblockedgameszone.com/game/1v1-lol) |
-| **BitLife** | Simulation | [Play Now](https://www.unblockedgameszone.com/game/bitlife) |
+| **Retro Bowl** | Sports | [Play Now](https://www.unblockedgameszone.com/category/action-games) |
+| **Slope** | Running / 3D | [Play Now](https://www.unblockedgameszone.com/category/racing-games) |
+| **1v1.LOL** | Action / Shooter | [Play Now](https://www.unblockedgameszone.com/category/arcade-games) |
+| **BitLife** | Simulation | [Play Now](https://www.unblockedgameszone.com/category/puzzle-games) |
 
 ---
 
